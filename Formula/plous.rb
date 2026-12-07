@@ -1,16 +1,9 @@
 class Plous < Formula
   desc "Kubernetes lifecycle tool for your terminal"
   homepage "https://github.com/simjay/plous"
-  url "https://github.com/simjay/plous/archive/refs/tags/v0.0.6.tar.gz"
-  sha256 "e7f47ffb5ee8b05622bec09d2c9bf3d7af2110f23d058a4627cb059b80e73df8"
+  url "https://github.com/simjay/plous/archive/refs/tags/v0.0.7.tar.gz"
+  sha256 "5e38604fa3edb6acbaf27e8356ebc61202902bafacd718e3d96cff9923c30e30"
   license "Apache-2.0"
-
-  bottle do
-    root_url "https://github.com/simjay/homebrew-tap/releases/download/plous-0.0.6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e185b6c8cc5f629082e5eacb01fe61f0af2afe434255b69f1097b0150086bec1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "dd1a1844b0384df7c80203bed9af9eb5cb0135ceebba5f4a6b361c65b6537caa"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "689f57c9058fb00c431440a3ad35a059993c4365f6f29193a1c282953f6a38fc"
-  end
 
   depends_on "go@1.26" => :build
 
