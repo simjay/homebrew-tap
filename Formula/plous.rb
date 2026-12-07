@@ -5,6 +5,13 @@ class Plous < Formula
   sha256 "5e38604fa3edb6acbaf27e8356ebc61202902bafacd718e3d96cff9923c30e30"
   license "Apache-2.0"
 
+  bottle do
+    root_url "https://github.com/simjay/homebrew-tap/releases/download/plous-0.0.7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "25f3967b80edadb3a030345691133f6dc6fc1ab6528dc314c3d2e282fe7c8c7a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "d400db16ea18481b34b1024ed37b669c50b3859059f006f0d1550c1cefc7317b"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "ee41f77ca9d705886f5464e5b5659da54c1eb94af433a4e8e42b85e897d7a63e"
+  end
+
   depends_on "go@1.26" => :build
 
   def install
